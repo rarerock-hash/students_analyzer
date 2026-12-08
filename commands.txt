@@ -1,0 +1,11 @@
+# Перевірка версії Python
+python --version
+
+# Встановлення Pandas
+python -m pip install pandas
+
+# Збереження залежностей
+python -m pip freeze > requirements.txt
+
+# Запуск програми
+python main.py
